@@ -17,12 +17,10 @@ dev = ["pytest>=7.0"]
 [project.scripts]
 sniff-ford-pids = "sniff_ford_pids.cli:main"
 
-[tool.setuptools.packages.find]
-where = ["src"]
 
 [tool.setuptools.package-data]
 sniff_ford_pids = ["data/*.csv"]
 
 [tool.pytest.ini_options]
-pythonpath = ["src"]
+pythonpath = ["."]
 testpaths = ["tests"]
