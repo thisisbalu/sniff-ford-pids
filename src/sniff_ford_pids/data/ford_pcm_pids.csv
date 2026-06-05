@@ -1,0 +1,10 @@
+mode_and_pid,short_name,long_name,units,equation,header,source_model,source_url,extended_only
+221E1C,TFT,Transmission Fluid Temperature,C,(((signed(A)*256)+B)*(9/8)+320)/10,7E0,F-150 3.5L EcoBoost,https://www.f150ecoboost.net/threads/transmission-pids-for-torque-pro.30322/,false
+22F446,AAT,Ambient Air Temperature,C,A-40,7E0,Ford 6.7L PowerStroke,https://www.thedieselstop.com/threads/torque-pro-app-ford-6-7l-extended-pids.446986/,false
+2216DC,MFF_0_CNT,Number of Drive Cycles Since DTC Clear / Misfire,count,A,7E0,Ford PCM (misfire),https://wiki.torque-bhp.com/view/PIDs,false
+221616,MFTOT,Total Number of Misfires,count,(A*256)+B,7E0,Ford PCM (misfire),https://wiki.torque-bhp.com/view/PIDs,false
+221446,ICP,Injection Control Pressure (HPOP),kPa,(A*256)+B,7E0,Ford 6.0L PowerStroke,https://www.ford-trucks.com/forums/1073405-torque-app-ford-extended-pids.html,false
+221310,EOT,Engine Oil Temperature,C,A-40,7E0,Ford 6.0L PowerStroke,https://www.ford-trucks.com/forums/1073405-torque-app-ford-extended-pids.html,false
+2209D0,FICM_MAIN,FICM Main Power,V,(A*256+B)/1000,7E0,Ford 6.0L PowerStroke,https://www.ford-trucks.com/forums/1073405-torque-app-ford-extended-pids.html,false
+2209CF,FICM_LOGIC,FICM Logic Power,V,(A*256+B)/1000,7E0,Ford 6.0L PowerStroke,https://www.ford-trucks.com/forums/1073405-torque-app-ford-extended-pids.html,false
+2211C6,EOP_PRESS,Engine Oil Pressure,kPa,,7E0,unverified (user example),,false
